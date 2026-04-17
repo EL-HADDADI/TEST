@@ -1,0 +1,280 @@
+body{
+    background-image: url(img/bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.heading{
+    font-size: 13px;
+    background-color: transparent;
+    color: white;
+    padding: 0;
+    width: 90%;
+    margin: 0px auto;
+    margin-top: 2px;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+}
+.logo{
+    position: fixed;
+    width: 120px;
+    height: 24px;
+    transform: scale(1.16);
+    filter: drop-shadow(0 0 24px rgba(0,0,0,.15));
+}
+svg:not(:root) {
+    overflow-clip-margin: content-box;
+    overflow: hidden;
+}
+
+#head-mid{ 
+    margin-top: 10px;
+    position: relative;
+    position: fixed;
+}
+
+#hm{}
+
+#head-mid a{ 
+    text-decoration: none;
+}
+
+#head-right{ 
+    margin-top: 10px;
+    text-align: right;
+    
+    
+}
+
+
+
+
+.s-box {
+    /* width: 580px; */
+    width: 40vw;
+    margin: 0px auto;
+    margin-top: 100px;
+    position: relative;
+    text-align: center;
+  }
+  
+  #mic{
+    margin-right: 25px;
+  }
+  
+  @media only screen and (max-width: 600px) {
+    .s-box {
+      width: 80vw;
+    }
+  
+    }
+  
+    @media only screen and (max-width: 430px) {
+    #certified img, #certified p{
+      margin-top: 70px;
+    }
+    
+    }
+  
+  
+  
+  .s-box .s-input {
+    display: block;
+    border: 1px solid #ddd;
+    color: black;
+    font-size: 16px;
+    padding: 13px;
+    padding-left: 20px;
+    border-radius: 25px;
+    width: 100%;
+    transition: box-shadow 100ms;
+    outline: none;
+    background-color: white#202124;
+    resize: none;
+    word-wrap: break-word;
+    word-break: break-all;
+  }
+  
+  .s-box  .s-input:hover {
+    box-shadow: 0 1px 6px 0 #171717;
+      background: white;
+      border-color: white;
+  }
+  
+  
+  .s-box .search-icon {
+    width: 20px;
+  
+    position: absolute;
+    top: 13px;
+    left: 14px;
+    
+  }
+  .s-box .vs-icon {
+    width: 20px;
+    position: absolute;
+    top: 13px;
+    right: 14px;
+  }
+  
+  .s-btn {
+    border: 1px solid transparent;
+    padding: 9px 15px;
+    color: white;
+    font-size: 14px;
+    border: 1px solid #303134;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-top: 28px;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 100ms;
+    height: 36px;
+  
+    background-color: #303134;
+    text-align: center;
+  }
+  .s-btn:hover {
+    border: 1px solid #aaa;
+  }
+  
+
+  .search input[type="text"] {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+  }
+  
+  .search button {
+    padding: 10px 40px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: #f2f2f2;
+    cursor: pointer;
+  }
+
+  #opacity-div{
+    transition: 0.1s;
+    -webkit-transition: 0.1s;
+    -moz-transition: 0.1s;
+    -ms-transition: 0.1s;
+    -o-transition: 0.1s;
+}
+
+
+
+#arrow-container{
+  margin-top: 200px;
+    bottom: 22.5vh;
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;    
+}
+
+#arrow-container-expand{
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+
+}
+
+
+
+#info-container{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+
+#info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: rgba(48, 43, 43, 0.6);
+    color: white;
+}
+
+#reward-svg{
+  height: 20px;
+  width: 20px;
+}
+
+
+
+#news{
+  text-align: center;
+  justify-content: center;
+  padding-bottom: 130px;
+
+}
+
+#n1{
+  justify-content: center;
+  color: white;
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+  
+  
+  
+  
+  
+}
+
+#n2{
+  
+  color: white;
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+  
+}
+
+#n3{
+  
+  color: white;
+  
+  
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+}
+
+#n4{
+  
+  color: white;
+  
+  
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+}
+
+#n5{
+  
+  color: white;
+  
+  
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+}
+#n6{
+  
+  color: white;
+  
+  
+  margin: 2px;
+  height: 130px;
+  padding: 0;
+}
